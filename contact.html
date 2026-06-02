@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt – MůjWeb</title>
+  <meta name="description" content="Kontaktujte nás. Rádi vám pomůžeme." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">MůjWeb</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Domů</a></li>
+      <li><a href="about.html">O nás</a></li>
+      <li><a href="services.html">Služby</a></li>
+      <li><a href="contact.html" class="active">Kontakt</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main>
+  <section style="padding-top: 64px; padding-bottom: 32px; background: var(--color-surface);">
+    <div class="container">
+      <h1 style="font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 800;">Kontakt</h1>
+      <p style="color: var(--color-muted); margin-top: 10px; font-size: 1.1rem;">Napište nám nebo zavolejte. Odpovídáme do 24 hodin.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>Pošlete nám zprávu</h2>
+      </div>
+
+      <form id="contact-form">
+        <div class="form-grid">
+          <div>
+            <label for="name">Jméno *</label>
+            <input type="text" id="name" name="name" placeholder="Jan Novák" required />
+          </div>
+          <div>
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="jan@example.cz" required />
+          </div>
+          <div>
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" name="phone" placeholder="+420 000 000 000" />
+          </div>
+          <div>
+            <label for="subject">Předmět *</label>
+            <select id="subject" name="subject" required>
+              <option value="">Vyberte...</option>
+              <option value="service">Poptávka služby</option>
+              <option value="consultation">Konzultace</option>
+              <option value="support">Podpora</option>
+              <option value="other">Jiné</option>
+            </select>
+          </div>
+          <div class="form-full">
+            <label for="message">Zpráva *</label>
+            <textarea id="message" name="message" placeholder="Napište nám, jak vám můžeme pomoci..." required></textarea>
+          </div>
+          <div class="form-full" style="text-align: center;">
+            <button type="submit" class="btn btn-primary">Odeslat zprávu</button>
+          </div>
+        </div>
+      </form>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; max-width: 640px; margin: 56px auto 0; text-align: center;">
+        <div class="card">
+          <div class="card-icon">📧</div>
+          <h3>E-mail</h3>
+          <p><a href="mailto:info@mujweb.cz" style="color: var(--color-primary);">info@mujweb.cz</a></p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📞</div>
+          <h3>Telefon</h3>
+          <p><a href="tel:+420000000000" style="color: var(--color-primary);">+420 000 000 000</a></p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📍</div>
+          <h3>Adresa</h3>
+          <p>Ulice 123<br />Praha 1, 110 00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="nav-logo" href="index.html">MůjWeb</a>
+        <p>Krátký popis firmy nebo projektu.</p>
+      </div>
+      <div>
+        <h4>Navigace</h4>
+        <ul>
+          <li><a href="index.html">Domů</a></li>
+          <li><a href="about.html">O nás</a></li>
+          <li><a href="services.html">Služby</a></li>
+          <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="mailto:info@mujweb.cz">info@mujweb.cz</a></li>
+          <li><a href="tel:+420000000000">+420 000 000 000</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MůjWeb. Všechna práva vyhrazena.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

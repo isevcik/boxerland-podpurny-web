@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O nás – MůjWeb</title>
+  <meta name="description" content="Zjistěte více o nás, naší historii a hodnotách." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">MůjWeb</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Domů</a></li>
+      <li><a href="about.html" class="active">O nás</a></li>
+      <li><a href="services.html">Služby</a></li>
+      <li><a href="contact.html">Kontakt</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main>
+  <section style="padding-top: 64px; padding-bottom: 32px; background: var(--color-surface);">
+    <div class="container">
+      <h1 style="font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 800;">O nás</h1>
+      <p style="color: var(--color-muted); margin-top: 10px; font-size: 1.1rem;">Krátce o tom, kdo jsme a co nás žene vpřed.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img">🏢</div>
+        <div class="about-text">
+          <h3>Náš příběh</h3>
+          <p>Zde napište příběh vaší firmy nebo projektu. Kdy vznikl, proč vznikl a co vás přivedlo k tomu, co děláte dnes.</p>
+          <p>Přidejte konkrétní fakta – rok vzniku, počet klientů, projekty. Čísla budují důvěru.</p>
+          <a class="btn btn-primary" href="contact.html" style="margin-top: 20px;">Spojte se s námi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--color-surface);">
+    <div class="container">
+      <div class="section-title">
+        <h2>Naše hodnoty</h2>
+        <p>Co nás definuje a jak přistupujeme k práci.</p>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">💡</div>
+          <h3>Inovace</h3>
+          <p>Hledáme nová řešení a nebojíme se experimentovat.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Důvěra</h3>
+          <p>Transparentnost a férovost jsou pro nás samozřejmostí.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌱</div>
+          <h3>Růst</h3>
+          <p>Neustále se rozvíjíme a pomáháme růst i našim klientům.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="nav-logo" href="index.html">MůjWeb</a>
+        <p>Krátký popis firmy nebo projektu.</p>
+      </div>
+      <div>
+        <h4>Navigace</h4>
+        <ul>
+          <li><a href="index.html">Domů</a></li>
+          <li><a href="about.html">O nás</a></li>
+          <li><a href="services.html">Služby</a></li>
+          <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="mailto:info@mujweb.cz">info@mujweb.cz</a></li>
+          <li><a href="tel:+420000000000">+420 000 000 000</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MůjWeb. Všechna práva vyhrazena.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
